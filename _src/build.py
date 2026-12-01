@@ -12,7 +12,7 @@ SRC = os.path.join(ROOT, "_src", "pages")
 SITE = "https://eikonstudio.in"
 
 # Google Analytics 4 measurement ID, e.g. "G-ABC123XYZ". Leave empty to turn analytics off.
-GA_ID = ""
+GA_ID = "G-JBVZ6884VP"
 
 PAGES = [
     # file in _src/pages, output path, nav key, <title>, meta description
