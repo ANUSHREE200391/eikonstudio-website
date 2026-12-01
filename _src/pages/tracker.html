@@ -1,0 +1,92 @@
+<main id="main">
+  <section class="page-hero bg-ink" aria-labelledby="page-title">
+    <div class="wrap ph-grid">
+      <div>
+        <p class="eyebrow">Free template</p>
+        <h1 id="page-title" class="display h-xl">Your free tracker <span class="text-pink">is ready.</span></h1>
+        <p class="lead muted">Find out what every ₹1 you spend on Instagram brings back. A Google Sheet that does the maths for you, in about 30 seconds a day.</p>
+        <div class="btn-row">
+          <a class="btn btn-pink" href="{{tracker}}" target="_blank" rel="noopener" data-track="get_tracker" data-track-place="top">Get my free tracker <span class="arrow" aria-hidden="true">→</span></a>
+        </div>
+        <p class="tk-fine">Free. No sign-up with us. You'll need a Google account to save your copy.</p>
+      </div>
+      <div class="cat-card pose-hover"><img class="pose" src="{{B}}assets/img/cat/cat-analyse.webp" alt="eikon cat looking at a chart" width="250" height="225"></div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="preview-title">
+    <div class="wrap tk-preview">
+      <div class="reveal">
+        <p class="eyebrow">What you get</p>
+        <h2 id="preview-title" class="display h-lg">One number that tells you <span class="hl">if Instagram pays.</span></h2>
+        <p class="lead">Type in your Instagram customers, their bills and what you spent on ads. Your results page works out the rest: the return on every ₹1, your cost per customer and a clear yes or not yet.</p>
+        <p class="muted">Made for cafés, boutiques, jewellery brands and any local business that gets customers from Instagram.</p>
+      </div>
+      <figure class="tk-card reveal" aria-label="Sample results page from the tracker">
+        <div class="tk-top">
+          <p class="tk-kicker">Sample results</p>
+          <p class="tk-q">Every ₹1 you spent on Instagram brought back</p>
+          <p class="tk-big">₹3.80</p>
+          <p class="tk-verdict">Yes: Instagram is paying for itself</p>
+        </div>
+        <dl class="tk-stats">
+          <div><dt>New customers</dt><dd>34</dd></div>
+          <div><dt>Sales from them</dt><dd>₹26,600</dd></div>
+          <div><dt>Spent on Instagram</dt><dd>₹7,000</dd></div>
+          <div><dt>Cost per customer</dt><dd class="text-pink">₹206</dd></div>
+        </dl>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section bg-ink" aria-labelledby="how-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <p class="eyebrow">How it works</p>
+          <h2 id="how-title" class="display h-lg">Four steps.</h2>
+        </div>
+        <p class="muted">No formulas to learn. Type in the yellow boxes and your results update by themselves.</p>
+      </div>
+      <ol class="steps reveal">
+        <li><h3>Get your copy</h3><p>Tap the button and choose "Make a copy". The tracker saves to your own Google Drive.</p></li>
+        <li><h3>Fill in daily</h3><p>Write how many customers came from Instagram and their total bill.</p></li>
+        <li><h3>Add weekly spend</h3><p>Once a week, add what you spent on ads and boosts.</p></li>
+        <li><h3>See your number</h3><p>Open Your results to see what every ₹1 brought back.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="faq-title">
+    <div class="wrap tk-faq">
+      <h2 id="faq-title" class="display h-md reveal">Good to know</h2>
+      <dl class="reveal">
+        <dt>Is it really free?</dt>
+        <dd>Yes. No payment and no sign-up with us.</dd>
+        <dt>Does it work on my phone?</dt>
+        <dd>Yes, in the free Google Sheets app. If the button opens inside Instagram and asks you to sign in, tap the ••• menu and choose "Open in browser".</dd>
+        <dt>Can eikon studio see my numbers?</dt>
+        <dd>No. Your copy lives in your own Google account. We only see it if you send us a screenshot.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section bg-cream-2" aria-labelledby="cta-title">
+    <div class="wrap tk-cta reveal">
+      <h2 id="cta-title" class="display h-lg">Start your 30 days <span class="hl">today.</span></h2>
+      <div class="btn-row">
+        <a class="btn btn-pink" href="{{tracker}}" target="_blank" rel="noopener" data-track="get_tracker" data-track-place="bottom">Get my free tracker <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="{{wa}}" target="_blank" rel="noopener" data-track="tracker_whatsapp">Questions? WhatsApp us</a>
+      </div>
+      <p class="muted">When your 30 days are up, send us a screenshot of your results for a free 15-minute review.</p>
+    </div>
+  </section>
+</main>
+<script>
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("[data-track]");
+    if (a && typeof window.gtag === "function") {
+      window.gtag("event", a.getAttribute("data-track"), { place: a.getAttribute("data-track-place") || "" });
+    }
+  });
+</script>

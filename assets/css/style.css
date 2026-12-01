@@ -669,3 +669,28 @@ ul { margin: 0; padding: 0; list-style: none; }
   .marquee-track { animation: none; }
   .js .reveal { opacity: 1; transform: none; }
 }
+
+/* ---------- free tracker page ---------- */
+.tk-fine { margin: 16px 0 0; font-size: .85rem; color: var(--muted-dark); }
+.tk-preview { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(28px, 5vw, 64px); align-items: center; }
+.tk-card { margin: 0; border: var(--border); border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-pink); background: var(--cream); }
+.tk-top { background: var(--ink); color: var(--cream); text-align: center; padding: clamp(22px, 4vw, 36px) 18px; }
+.tk-top p { margin: 0; }
+.tk-kicker { color: var(--pink); font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.tk-q { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: clamp(.85rem, 1.6vw, 1.05rem); margin-top: 10px !important; }
+.tk-big { font-family: var(--font-display); font-weight: 900; color: var(--pink); font-size: clamp(3.2rem, 9vw, 5.4rem); line-height: 1; margin: 8px 0 !important; }
+.tk-verdict { font-family: var(--font-display); font-weight: 800; text-transform: uppercase; font-size: .95rem; }
+.tk-stats { display: grid; grid-template-columns: 1fr 1fr; margin: 0; }
+.tk-stats div { padding: 16px 12px; text-align: center; border-top: var(--border); }
+.tk-stats div:nth-child(odd) { border-right: var(--border); }
+.tk-stats dt { font-size: .72rem; font-weight: 600; text-transform: uppercase; color: var(--muted); letter-spacing: .04em; }
+.tk-stats dd { margin: 4px 0 0; font-family: var(--font-display); font-weight: 900; font-size: clamp(1.3rem, 2.6vw, 1.8rem); }
+.tk-faq { max-width: 760px; }
+.tk-faq h2 { margin-bottom: 24px; }
+.tk-faq dl { margin: 0; border-top: var(--border); }
+.tk-faq dt { font-weight: 700; padding-top: 18px; }
+.tk-faq dd { margin: 4px 0 0; padding-bottom: 18px; border-bottom: var(--border); color: var(--muted); }
+.tk-cta { text-align: center; display: grid; justify-items: center; gap: 22px; }
+.tk-cta .btn-row { justify-content: center; }
+.tk-cta p { margin: 0; max-width: 46ch; }
+@media (max-width: 960px) { .tk-preview { grid-template-columns: 1fr; } }

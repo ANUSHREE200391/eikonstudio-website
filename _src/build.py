@@ -11,6 +11,9 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, "_src", "pages")
 SITE = "https://eikonstudio.in"
 
+# Google Analytics 4 measurement ID, e.g. "G-ABC123XYZ". Leave empty to turn analytics off.
+GA_ID = ""
+
 PAGES = [
     # file in _src/pages, output path, nav key, <title>, meta description
     ("home", "index.html", "home",
@@ -31,6 +34,9 @@ PAGES = [
     ("contact", "contact/index.html", "contact",
      "Contact | eikon studio",
      "Start a project with eikon studio. Send an enquiry, email hello@eikonstudio.in or message us on WhatsApp."),
+    ("tracker", "tracker/index.html", "",
+     "Free 30-Day Instagram Money Tracker | eikon studio",
+     "A free Google Sheet that shows what every rupee you spend on Instagram brings back. Get your copy from eikon studio."),
     ("404", "404.html", "",
      "Page not found | eikon studio",
      "This page wandered off. Head back to eikon studio."),
@@ -57,7 +63,16 @@ CONTACT = {
     "wa_label": "+91 90628 83144",
     "ig": "https://www.instagram.com/eikon_studios_stories/",
     "fb": "https://www.facebook.com/share/1A7EmL7HiE/",
+    "tracker": "https://docs.google.com/spreadsheets/d/1Z95Nte6a1e1y3tYD3lMWxesx52dxzJE5393v3yMI9Sw/copy",
 }
+
+
+def analytics():
+    if not GA_ID:
+        return ""
+    return f"""<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}gtag("js",new Date());gtag("config","{GA_ID}");</script>
+"""
 
 
 def head(b, title, desc, canonical):
@@ -85,7 +100,7 @@ def head(b, title, desc, canonical):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap">
 <link rel="stylesheet" href="{b}assets/css/style.css">
 <script>document.documentElement.classList.add("js")</script>
-</head>
+{analytics()}</head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 """
