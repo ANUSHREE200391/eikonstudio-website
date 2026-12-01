@@ -694,3 +694,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 .tk-cta .btn-row { justify-content: center; }
 .tk-cta p { margin: 0; max-width: 46ch; }
 @media (max-width: 960px) { .tk-preview { grid-template-columns: 1fr; } }
+.tk-phone { margin: 14px 0 0; max-width: 46ch; font-size: .88rem; line-height: 1.5; padding: 10px 14px; border: 1px solid var(--pink); border-radius: 10px; color: var(--cream); }
+.tk-phone strong { color: var(--pink); }
+.tk-phone-light { margin: 0; color: var(--ink); background: var(--cream); }
+.tk-phone-light strong { color: var(--ink); }
