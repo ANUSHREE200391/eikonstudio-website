@@ -98,7 +98,7 @@ def head(b, title, desc, canonical):
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Inter:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="{b}assets/css/style.css">
+<link rel="stylesheet" href="{b}assets/css/style.css?v=20261222">
 <script>document.documentElement.classList.add("js")</script>
 {analytics()}</head>
 <body>
@@ -117,8 +117,7 @@ def header(b, active):
     return f"""<header class="site-header">
   <div class="wrap">
     <a class="wordmark" href="{home}" aria-label="eikon studio, home">
-      <img src="{b}assets/img/cat/cat-head.webp" alt="" width="38" height="38">
-      <span>eikon studio<span class="dot">.</span></span>
+      <img class="wordmark-logo" src="{b}assets/img/logo.svg" alt="eikon studio" width="202" height="52">
     </a>
     <div class="header-actions">
       <a class="header-contact" href="{b}contact/">Contact</a>
